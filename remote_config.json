@@ -57,6 +57,28 @@
         "bullettrack": "safe",
         "sdk": "safe"
       }
+    },
+    "com.krafton.bgmilite": {
+      "automode": false,
+      "floating": true,
+      "version": "",
+      "features": {
+        "aim": "safe",
+        "esp": "safe",
+        "bullettrack": "safe",
+        "sdk": "safe"
+      }
+    },
+    "com.tencent.igfit": {
+      "automode": false,
+      "floating": true,
+      "version": "",
+      "features": {
+        "aim": "safe",
+        "esp": "safe",
+        "bullettrack": "safe",
+        "sdk": "safe"
+      }
     }
   }
 }
